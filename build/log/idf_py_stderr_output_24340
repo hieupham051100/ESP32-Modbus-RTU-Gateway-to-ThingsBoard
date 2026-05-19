@@ -1,0 +1,50 @@
+[0;33m--- Warning: GDB cannot open serial ports accessed as COMx[0m
+[0;33m--- Using \\.\COM5 instead...[0m
+[0;33m--- esp-idf-monitor 1.8.0 on \\.\COM5 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400d9c95: [0;33mnetwork_eth_init_wait[0m[0m at [0;32mD:/ESP32_IDF/MY_ESP/mb_master/main/network_eth.c[0m[0m:[1;31m98[0m
+[0m--- 0x40088373: [0;33m_esp_error_check_failed[0m[0m at [0;32mD:/ESP32_IDF/ESP_IDF_ENV/Espressif/frameworks/esp-idf-v5.4.3/components/esp_system/esp_err.c[0m[0m:[1;31m49[0m
+[0m--- 0x40081d1d: [0;33mpanic_abort[0m[0m at [0;32mD:/ESP32_IDF/ESP_IDF_ENV/Espressif/frameworks/esp-idf-v5.4.3/components/esp_system/panic.c[0m[0m:[1;31m477[0m
+[0m--- 0x4008837d: [0;33mesp_system_abort[0m[0m at [0;32mD:/ESP32_IDF/ESP_IDF_ENV/Espressif/frameworks/esp-idf-v5.4.3/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m87[0m
+[0m--- 0x4008ee45: [0;33mabort[0m[0m at [0;32mD:/ESP32_IDF/ESP_IDF_ENV/Espressif/frameworks/esp-idf-v5.4.3/components/newlib/abort.c[0m[0m:[1;31m38[0m
+[0m--- 0x40088373: [0;33m_esp_error_check_failed[0m[0m at [0;32mD:/ESP32_IDF/ESP_IDF_ENV/Espressif/frameworks/esp-idf-v5.4.3/components/esp_system/esp_err.c[0m[0m:[1;31m49[0m
+[0m--- 0x400d9c95: [0;33mnetwork_eth_init_wait[0m[0m at [0;32mD:/ESP32_IDF/MY_ESP/mb_master/main/network_eth.c[0m[0m:[1;31m98[0m
+[0m--- 0x400d9a6b: [0;33mapp_main[0m[0m at [0;32mD:/ESP32_IDF/MY_ESP/mb_master/main/master.c[0m[0m:[1;31m585[0m
+[0m--- 0x401310c3: [0;33mmain_task[0m[0m at [0;32mD:/ESP32_IDF/ESP_IDF_ENV/Espressif/frameworks/esp-idf-v5.4.3/components/freertos/app_startup.c[0m[0m:[1;31m208[0m
+[0m--- 0x40088e21: [0;33mvPortTaskWrapper[0m[0m at [0;32mD:/ESP32_IDF/ESP_IDF_ENV/Espressif/frameworks/esp-idf-v5.4.3/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m139[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400d9c95: [0;33mnetwork_eth_init_wait[0m[0m at [0;32mD:/ESP32_IDF/MY_ESP/mb_master/main/network_eth.c[0m[0m:[1;31m98[0m
+[0m--- 0x40088373: [0;33m_esp_error_check_failed[0m[0m at [0;32mD:/ESP32_IDF/ESP_IDF_ENV/Espressif/frameworks/esp-idf-v5.4.3/components/esp_system/esp_err.c[0m[0m:[1;31m49[0m
+[0m--- 0x40081d1d: [0;33mpanic_abort[0m[0m at [0;32mD:/ESP32_IDF/ESP_IDF_ENV/Espressif/frameworks/esp-idf-v5.4.3/components/esp_system/panic.c[0m[0m:[1;31m477[0m
+[0m--- 0x4008837d: [0;33mesp_system_abort[0m[0m at [0;32mD:/ESP32_IDF/ESP_IDF_ENV/Espressif/frameworks/esp-idf-v5.4.3/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m87[0m
+[0m--- 0x4008ee45: [0;33mabort[0m[0m at [0;32mD:/ESP32_IDF/ESP_IDF_ENV/Espressif/frameworks/esp-idf-v5.4.3/components/newlib/abort.c[0m[0m:[1;31m38[0m
+[0m--- 0x40088373: [0;33m_esp_error_check_failed[0m[0m at [0;32mD:/ESP32_IDF/ESP_IDF_ENV/Espressif/frameworks/esp-idf-v5.4.3/components/esp_system/esp_err.c[0m[0m:[1;31m49[0m
+[0m--- 0x400d9c95: [0;33mnetwork_eth_init_wait[0m[0m at [0;32mD:/ESP32_IDF/MY_ESP/mb_master/main/network_eth.c[0m[0m:[1;31m98[0m
+[0m--- 0x400d9a6b: [0;33mapp_main[0m[0m at [0;32mD:/ESP32_IDF/MY_ESP/mb_master/main/master.c[0m[0m:[1;31m585[0m
+[0m--- 0x401310c3: [0;33mmain_task[0m[0m at [0;32mD:/ESP32_IDF/ESP_IDF_ENV/Espressif/frameworks/esp-idf-v5.4.3/components/freertos/app_startup.c[0m[0m:[1;31m208[0m
+[0m--- 0x40088e21: [0;33mvPortTaskWrapper[0m[0m at [0;32mD:/ESP32_IDF/ESP_IDF_ENV/Espressif/frameworks/esp-idf-v5.4.3/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m139[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400d9c95: [0;33mnetwork_eth_init_wait[0m[0m at [0;32mD:/ESP32_IDF/MY_ESP/mb_master/main/network_eth.c[0m[0m:[1;31m98[0m
+[0m--- 0x40088373: [0;33m_esp_error_check_failed[0m[0m at [0;32mD:/ESP32_IDF/ESP_IDF_ENV/Espressif/frameworks/esp-idf-v5.4.3/components/esp_system/esp_err.c[0m[0m:[1;31m49[0m
+[0m--- 0x40081d1d: [0;33mpanic_abort[0m[0m at [0;32mD:/ESP32_IDF/ESP_IDF_ENV/Espressif/frameworks/esp-idf-v5.4.3/components/esp_system/panic.c[0m[0m:[1;31m477[0m
+[0m--- 0x4008837d: [0;33mesp_system_abort[0m[0m at [0;32mD:/ESP32_IDF/ESP_IDF_ENV/Espressif/frameworks/esp-idf-v5.4.3/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m87[0m
+[0m--- 0x4008ee45: [0;33mabort[0m[0m at [0;32mD:/ESP32_IDF/ESP_IDF_ENV/Espressif/frameworks/esp-idf-v5.4.3/components/newlib/abort.c[0m[0m:[1;31m38[0m
+[0m--- 0x40088373: [0;33m_esp_error_check_failed[0m[0m at [0;32mD:/ESP32_IDF/ESP_IDF_ENV/Espressif/frameworks/esp-idf-v5.4.3/components/esp_system/esp_err.c[0m[0m:[1;31m49[0m
+[0m--- 0x400d9c95: [0;33mnetwork_eth_init_wait[0m[0m at [0;32mD:/ESP32_IDF/MY_ESP/mb_master/main/network_eth.c[0m[0m:[1;31m98[0m
+[0m--- 0x400d9a6b: [0;33mapp_main[0m[0m at [0;32mD:/ESP32_IDF/MY_ESP/mb_master/main/master.c[0m[0m:[1;31m585[0m
+[0m--- 0x401310c3: [0;33mmain_task[0m[0m at [0;32mD:/ESP32_IDF/ESP_IDF_ENV/Espressif/frameworks/esp-idf-v5.4.3/components/freertos/app_startup.c[0m[0m:[1;31m208[0m
+[0m--- 0x40088e21: [0;33mvPortTaskWrapper[0m[0m at [0;32mD:/ESP32_IDF/ESP_IDF_ENV/Espressif/frameworks/esp-idf-v5.4.3/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m139[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400d9c95: [0;33mnetwork_eth_init_wait[0m[0m at [0;32mD:/ESP32_IDF/MY_ESP/mb_master/main/network_eth.c[0m[0m:[1;31m98[0m
+[0m--- 0x40088373: [0;33m_esp_error_check_failed[0m[0m at [0;32mD:/ESP32_IDF/ESP_IDF_ENV/Espressif/frameworks/esp-idf-v5.4.3/components/esp_system/esp_err.c[0m[0m:[1;31m49[0m
+[0m--- 0x40081d1d: [0;33mpanic_abort[0m[0m at [0;32mD:/ESP32_IDF/ESP_IDF_ENV/Espressif/frameworks/esp-idf-v5.4.3/components/esp_system/panic.c[0m[0m:[1;31m477[0m
+[0m--- 0x4008837d: [0;33mesp_system_abort[0m[0m at [0;32mD:/ESP32_IDF/ESP_IDF_ENV/Espressif/frameworks/esp-idf-v5.4.3/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m87[0m
+[0m--- 0x4008ee45: [0;33mabort[0m[0m at [0;32mD:/ESP32_IDF/ESP_IDF_ENV/Espressif/frameworks/esp-idf-v5.4.3/components/newlib/abort.c[0m[0m:[1;31m38[0m
+[0m--- 0x40088373: [0;33m_esp_error_check_failed[0m[0m at [0;32mD:/ESP32_IDF/ESP_IDF_ENV/Espressif/frameworks/esp-idf-v5.4.3/components/esp_system/esp_err.c[0m[0m:[1;31m49[0m
+[0m--- 0x400d9c95: [0;33mnetwork_eth_init_wait[0m[0m at [0;32mD:/ESP32_IDF/MY_ESP/mb_master/main/network_eth.c[0m[0m:[1;31m98[0m
+[0m--- 0x400d9a6b: [0;33mapp_main[0m[0m at [0;32mD:/ESP32_IDF/MY_ESP/mb_master/main/master.c[0m[0m:[1;31m585[0m
+[0m--- 0x401310c3: [0;33mmain_task[0m[0m at [0;32mD:/ESP32_IDF/ESP_IDF_ENV/Espressif/frameworks/esp-idf-v5.4.3/components/freertos/app_startup.c[0m[0m:[1;31m208[0m
+[0m--- 0x40088e21: [0;33mvPortTaskWrapper[0m[0m at [0;32mD:/ESP32_IDF/ESP_IDF_ENV/Espressif/frameworks/esp-idf-v5.4.3/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m139[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m

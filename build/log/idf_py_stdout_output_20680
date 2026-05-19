@@ -1,0 +1,679 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x7 (DOWNLOAD_BOOT(UART0/UART1/SDIO_REI_REO_V2))
+waiting for download
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF v5.4.3 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 23 2026 23:45:25[0m
+[0;32mI (30) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (34) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1ef0ch (126732) map[0m
+[0;32mI (131) esp_image: segment 1: paddr=0002ef34 vaddr=3ffb0000 size=010e4h (  4324) load[0m
+[0;32mI (133) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=600b8h (393400) map[0m
+[0;32mI (270) esp_image: segment 3: paddr=000900e0 vaddr=3ffb10e4 size=015e8h (  5608) load[0m
+[0;32mI (272) esp_image: segment 4: paddr=000916d0 vaddr=40080000 size=1071ch ( 67356) load[0m
+[0;32mI (300) esp_image: segment 5: paddr=000a1df4 vaddr=50000000 size=0001ch (    28) load[0m
+[0;32mI (308) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (308) boot: Disabling RNG early entropy source...[0m
+[0;32mI (320) cpu_start: Multicore app[0m
+[0;32mI (328) cpu_start: Pro cpu start user code[0m
+[0;32mI (328) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (329) app_init: Application information:[0m
+[0;32mI (329) app_init: Project name:     modbus_master[0m
+[0;32mI (333) app_init: App version:      1[0m
+I (336) app_init: Compile time:     May 19 2026 10:35:33
+[0;32mI (341) app_init: ELF file SHA256:  2bf0a4c36...[0m
+[0;32mI (346) app_init: ESP-IDF:          v5.4.3[0m
+[0;32mI (350) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (353) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (357) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (362) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (368) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (373) heap_init: At 3FFB49B8 len 0002B648 (173 KiB): DRAM[0m
+[0;32mI (378) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (383) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (389) heap_init: At 4009071C len 0000F8E4 (62 KiB): IRAM[0m
+[0;32mI (396) spi_flash: detected chip: generic[0m
+[0;32mI (398) spi_flash: flash io: dio[0m
+[0;33mW (401) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (414) main_task: Started on CPU0[0m
+[0;32mI (424) main_task: Calling app_main()[0m
+[1;31mE (524) esp.emac: emac_esp32_init(428): reset timeout[0m
+[1;31mE (524) esp_eth: esp_eth_driver_install(228): init mac failed[0m
+[1;31mE (524) ethernet_init: eth_init_internal(338): Ethernet driver install failed[0m
+[0;32mI (524) gpio: GPIO[0]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (534) gpio: GPIO[18]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (544) gpio: GPIO[19]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (554) gpio: GPIO[21]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (554) gpio: GPIO[22]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (564) gpio: GPIO[23]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (574) gpio: GPIO[25]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (584) gpio: GPIO[26]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (594) gpio: GPIO[27]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[1;31mE (604) ethernet_init: ethernet_init_all(603): internal Ethernet init failed[0m
+[0;32mI (604) ethernet_init: All Ethernet devices were deinitialized[0m
+ESP_ERROR_CHECK failed: esp_err_t 0xffffffff (ESP_FAIL) at 0x400d9845
+file: "./main/network_eth.c" line 98
+func: network_eth_init_wait
+expression: ethernet_init_all(&eth_handles, &eth_port_cnt)
+
+abort() was called at PC 0x40088373 on core 0
+
+
+Backtrace: 0x40081d1d:0x3ffb6b70 0x4008837d:0x3ffb6b90 0x4008ee45:0x3ffb6bb0 0x40088373:0x3ffb6c20 0x400d9845:0x3ffb6c50 0x400d961b:0x3ffb6c90 0x4012e173:0x3ffb6cb0 0x40088e21:0x3ffb6ce0
+
+
+
+
+ELF file SHA256: 2bf0a4c36
+
+Rebooting...
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF v5.4.3 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 23 2026 23:45:25[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (33) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1ef0ch (126732) map[0m
+[0;32mI (131) esp_image: segment 1: paddr=0002ef34 vaddr=3ffb0000 size=010e4h (  4324) load[0m
+[0;32mI (133) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=600b8h (393400) map[0m
+[0;32mI (270) esp_image: segment 3: paddr=000900e0 vaddr=3ffb10e4 size=015e8h (  5608) load[0m
+[0;32mI (272) esp_image: segment 4: paddr=000916d0 vaddr=40080000 size=1071ch ( 67356) load[0m
+[0;32mI (300) esp_image: segment 5: paddr=000a1df4 vaddr=50000000 size=0001ch (    28) load[0m
+[0;32mI (308) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (308) boot: Disabling RNG early entropy source...[0m
+[0;32mI (320) cpu_start: Multicore app[0m
+[0;32mI (328) cpu_start: Pro cpu start user code[0m
+[0;32mI (328) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (329) app_init: Application information:[0m
+[0;32mI (329) app_init: Project name:     modbus_master[0m
+[0;32mI (333) app_init: App version:      1[0m
+[0;32mI (336) app_init: Compile time:     May 19 2026 10:35:33[0m
+[0;32mI (341) app_init: ELF file SHA256:  2bf0a4c36...[0m
+[0;32mI (346) app_init: ESP-IDF:          v5.4.3[0m
+[0;32mI (350) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (353) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (357) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (361) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (368) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (373) heap_init: At 3FFB49B8 len 0002B648 (173 KiB): DRAM[0m
+I (378) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM
+[0;32mI (383) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (389) heap_init: At 4009071C len 0000F8E4 (62 KiB): IRAM[0m
+[0;32mI (395) spi_flash: detected chip: generic[0m
+[0;32mI (398) spi_flash: flash io: dio[0m
+[0;33mW (401) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (414) main_task: Started on CPU0[0m
+[0;32mI (424) main_task: Calling app_main()[0m
+[1;31mE (524) esp.emac: emac_esp32_init(428): reset timeout[0m
+[1;31mE (524) esp_eth: esp_eth_driver_install(228): init mac failed[0m
+[1;31mE (524) ethernet_init: eth_init_internal(338): Ethernet driver install failed[0m
+[0;32mI (524) gpio: GPIO[0]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (534) gpio: GPIO[18]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (544) gpio: GPIO[19]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (554) gpio: GPIO[21]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (554) gpio: GPIO[22]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (564) gpio: GPIO[23]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (574) gpio: GPIO[25]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (584) gpio: GPIO[26]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (594) gpio: GPIO[27]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[1;31mE (604) ethernet_init: ethernet_init_all(603): internal Ethernet init failed[0m
+[0;32mI (604) ethernet_init: All Ethernet devices were deinitialized[0m
+ESP_ERROR_CHECK failed: esp_err_t 0xffffffff (ESP_FAIL) at 0x400d9845
+file: "./main/network_eth.c" line 98
+func: network_eth_init_wait
+expression: ethernet_init_all(&eth_handles, &eth_port_cnt)
+
+abort() was called at PC 0x40088373 on core 0
+
+
+Backtrace: 0x40081d1d:0x3ffb6b70 0x4008837d:0x3ffb6b90 0x4008ee45:0x3ffb6bb0 0x4008
+8373:0x3ffb6c20 0x400d9845:0x3ff
+b6c50 0x400d961b:0x3ffb6c90 0x40
+12e173:0x3ffb6cb0 0x40088e21:0x3
+ffb6ce0
+
+
+
+
+ELF file SHA256: 2bf0a4c36
+
+Rebooting...
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF v5.4.3 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 23 2026 23:45:25[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (33) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1ef0ch (126732) map[0m
+[0;32mI (131) esp_image: segment 1: paddr=0002ef34 vaddr=3ffb0000 size=010e4h (  4324) load[0m
+[0;32mI (133) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=600b8h (393400) map[0m
+[0;32mI (270) esp_image: segment 3: paddr=000900e0 vaddr=3ffb10e4 size=015e8h (  5608) load[0m
+[0;32mI (272) esp_image: segment 4: paddr=000916d0 vaddr=40080000 size=1071ch ( 67356) load[0m
+[0;32mI (300) esp_image: segment 5: paddr=000a1df4 vaddr=50000000 size=0001ch (    28) load[0m
+[0;32mI (308) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (308) boot: Disabling RNG early entropy source...[0m
+[0;32mI (320) cpu_start: Multicore app[0m
+[0;32mI (328) cpu_start: Pro cpu start user code[0m
+[0;32mI (328) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (329) app_init: Application information:[0m
+[0;32mI (329) app_init: Project name:     modbus_master[0m
+[0;32mI (333) app_init: App version:      1[0m
+[0;32mI (336) app_init: Compile time:     May 19 2026 10:35:33[0m
+[0;32mI (341) app_init: ELF file SHA256:  2bf0a4c36...[0m
+[0;32mI (346) app_init: ESP-IDF:          v5.4.3[0m
+[0;32mI (350) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (353) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (357) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (361) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (368) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (373) heap_init: At 3FFB49B8 len 0002B648 (173 KiB): DRAM[0m
+[0;32mI (378) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (383) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (389) heap_init: At 4009071C len 0000F8E4 (62 KiB): IRAM[0m
+[0;32mI (395) spi_flash: detected chip: generic[0m
+[0;32mI (398) spi_flash: flash io: dio[0m
+[0;33mW (401) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (414) main_task: Started on CPU0[0m
+[0;32mI (424) main_task: Calling app_main()[0m
+[1;31mE (524) esp.emac: emac_esp32_init(428): reset timeout[0m
+[1;31mE (524) esp_eth: esp_eth_driver_install(228): init mac failed[0m
+[1;31mE (524) ethernet_init: eth_init_internal(338): Ethernet driver install failed[0m
+[0;32mI (524) gpio: GPIO[0]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (534) gpio: GPIO[18]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (544) gpio: GPIO[19]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (554) gpio: GPIO[21]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (554) gpio: GPIO[22]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (564) gpio: GPIO[23]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (574) gpio: GPIO[25]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (584) gpio: GPIO[26]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (594) gpio: GPIO[27]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[1;31mE (604) ethernet_init: ethernet_init_all(603): internal Ethernet init failed[0m
+[0;32mI (604) ethernet_init: All Ethernet devices were deinitialized[0m
+ESP_ERROR_CHECK failed: esp_err_t 0xffffffff (ESP_FAIL) at 0x400d9845
+file: "./main/network_eth.c" line 98
+func: network_eth_init_wait
+expression: ethernet_init_all(&eth_handles, &eth_port_cnt)
+
+abort() was called at PC 0x40088373 on core 0
+
+
+Backtrace: 0x40081d1d:0x3ffb6b70 0x4008837d:0x3ffb6b90 0x4008ee45:0x3ffb6bb0 0x40088373:0x3ffb6c20 0x400d9845:0x3ffb6c50 0x400d961b:0x3ffb6c90 0x4012e173:0x3ffb6cb0 0x40088e21:0x3ffb6ce0
+
+
+
+
+ELF file SHA256: 2bf0a4c36
+
+Rebooting...
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF v5.4.3 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 23 2026 23:45:25[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (33) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1ef0ch (126732) map[0m
+[0;32mI (131) esp_image: segment 1: paddr=0002ef34 vaddr=3ffb0000 size=010e4h (  4324) load[0m
+[0;32mI (133) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=600b8h (393400) map[0m
+[0;32mI (270) esp_image: segment 3: paddr=000900e0 vaddr=3ffb10e4 size=015e8h (  5608) load[0m
+[0;32mI (272) esp_image: segment 4: paddr=000916d0 vaddr=40080000 size=1071ch ( 67356) load[0m
+[0;32mI (300) esp_image: segment 5: paddr=000a1df4 vaddr=50000000 size=0001ch (    28) load[0m
+[0;32mI (308) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (308) boot: Disabling RNG early entropy source...[0m
+[0;32mI (320) cpu_start: Multicore app[0m
+[0;32mI (328) cpu_start: Pro cpu start user code[0m
+[0;32mI (328) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (329) app_init: Application information:[0m
+[0;32mI (329) app_init: Project name:     modbus_master[0m
+[0;32mI (333) app_init: App version:      1[0m
+[0;32mI (336) app_init: Compile time:     May 19 2026 10:35:33[0m
+[0;32mI (341) app_init: ELF file SHA256:  2bf0a4c36...[0m
+[0;32mI (346) app_init: ESP-IDF:          v5.4.3[0m
+[0;32mI (350) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (353) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (357) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (361) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (368) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (373) heap_init: At 3FFB49B8 len 0002B648 (173 KiB): DRAM[0m
+[0;32mI (378) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (383) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (389) heap_init: At 4009071C len 0000F8E4 (62 KiB): IRAM[0m
+[0;32mI (395) spi_flash: detected chip: generic[0m
+[0;32mI (398) spi_flash: flash io: dio[0m
+[0;33mW (401) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (414) main_task: Started on CPU0[0m
+[0;32mI (424) main_task: Calling app_main()[0m
+[1;31mE (524) esp.emac: emac_esp32_init(428): reset timeout[0m
+[1;31mE (524) esp_eth: esp_eth_driver_install(228): init mac failed[0m
+[1;31mE (524) ethernet_init: eth_init_internal(338): Ethernet driver install failed[0m
+[0;32mI (524) gpio: GPIO[0]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (534) gpio: GPIO[18]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (544) gpio: GPIO[19]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (554) gpio: GPIO[21]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (554) gpio: GPIO[22]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (564) gpio: GPIO[23]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (574) gpio: GPIO[25]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (584) gpio: GPIO[26]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (594) gpio: GPIO[27]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[1;31mE (604) ethernet_init: ethernet_init_all(603): internal Ethernet init failed[0m
+[0;32mI (604) ethernet_init: All Ethernet devices were deinitialized[0m
+ESP_ERROR_CHECK failed: esp_err_t 0xffffffff (ESP_FAIL) at 0x400d9845
+file: "./main/network_eth.c" line 98
+func: network_eth_init_wait
+expression: ethernet_init_all(&eth_handles, &eth_port_cnt)
+
+abort() was called at PC 0x40088373 on core 0
+
+
+Backtrace: 0x40081d1d:0x3ffb6b70 0x4008837d:0x3ffb6b90 0x4008ee45:0x3ffb6bb0 0x40088373:0x3ffb6c20 0x400d9845:0x3ffb6c50 0x400d961b:0x3ffb6c90 0x4012e173:0x3ffb6cb0 0x40088e21:0x3ffb6ce0
+
+
+
+
+ELF file SHA256: 2bf0a4c36
+
+Rebooting...
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF v5.4.3 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 23 2026 23:45:25[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (33) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1ef0ch (126732) map[0m
+[0;32mI (131) esp_image: segment 1: paddr=0002ef34 vaddr=3ffb0000 size=010e4h (  4324) load[0m
+[0;32mI (133) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=600b8h (393400) map[0m
+[0;32mI (270) esp_image: segment 3: paddr=000900e0 vaddr=3ffb10e4 size=015e8h (  5608) load[0m
+[0;32mI (272) esp_image: segment 4: paddr=000916d0 vaddr=40080000 size=1071ch ( 67356) load[0m
+[0;32mI (300) esp_image: segment 5: paddr=000a1df4 vaddr=50000000 size=0001ch (    28) load[0m
+[0;32mI (308) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (308) boot: Disabling RNG early entropy source...[0m
+[0;32mI (320) cpu_start: Multicore app[0m
+[0;32mI (328) cpu_start: Pro cpu start user code[0m
+[0;32mI (328) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (329) app_init: Application information:[0m
+[0;32mI (329) app_init: Project name:     modbus_master[0m
+[0;32mI (333) app_init: App version:      1[0m
+[0;32mI (336) app_init: Compile time:     May 19 2026 10:35:33[0m
+[0;32mI (341) app_init: ELF file SHA256:  2bf0a4c36...[0m
+[0;32mI (346) app_init: ESP-IDF:          v5.4.3[0m
+[0;32mI (350) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (353) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (357) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (361) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (368) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (373) heap_init: At 3FFB49B8 len 0002B648 (173 KiB): DRAM[0m
+[0;32mI (378) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (383) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (389) heap_init: At 4009071C len 0000F8E4 (62 KiB): IRAM[0m
+[0;32mI (395) spi_flash: detected chip: generic[0m
+[0;32mI (398) spi_flash: flash io: dio[0m
+[0;33mW (401) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (414) main_task: Started on CPU0[0m
+[0;32mI (424) main_task: Calling app_main()[0m
+[1;31mE (524) esp.emac: emac_esp32_init(428): reset timeout[0m
+[1;31mE (524) esp_eth: esp_eth_driver_install(228): init mac failed[0m
+[1;31mE (524) ethernet_init: eth_init_internal(338): Ethernet driver install failed[0m
+[0;32mI (524) gpio: GPIO[0]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (534) gpio: GPIO[18]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (544) gpio: GPIO[19]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (554) gpio: GPIO[21]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (554) gpio: GPIO[22]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (564) gpio: GPIO[23]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (574) gpio: GPIO[25]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (584) gpio: GPIO[26]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (594) gpio: GPIO[27]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[1;31mE (604) ethernet_init: ethernet_init_all(603): internal Ethernet init failed[0m
+[0;32mI (604) ethernet_init: All Ethernet devices were deinitialized[0m
+ESP_ERROR_CHECK failed: esp_err_t 0xffffffff (ESP_FAIL) at 0x400d9845
+file: "./main/network_eth.c" line 98
+func: network_eth_init_wait
+expression: ethernet_init_all(&eth_handles, &eth_port_cnt)
+
+abort() was called at PC 0x40088373 on core 0
+
+
+Backtrace: 0x40081d1d:0x3ffb6b70 0x4008837d:0x3ffb6b90 0x4008ee45:0x3ffb6bb0 0x40088373:0x3ffb6c20 0x400d9845:0x3ffb6c50 0x400d961b:0x3ffb6c90 0x4012e173:0x3ffb6cb0 0x40088e21:0x3ffb6ce0
+
+
+
+
+ELF file SHA256: 2bf0a4c36
+
+Rebooting...
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF v5.4.3 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 23 2026 23:45:25[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (33) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1ef0ch (126732) map[0m
+[0;32mI (131) esp_image: segment 1: paddr=0002ef34 vaddr=3ffb0000 size=010e4h (  4324) load[0m
+[0;32mI (133) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=600b8h (393400) map[0m
+[0;32mI (270) esp_image: segment 3: paddr=000900e0 vaddr=3ffb10e4 size=015e8h (  5608) load[0m
+[0;32mI (272) esp_image: segment 4: paddr=000916d0 vaddr=40080000 size=1071ch ( 67356) load[0m
+[0;32mI (300) esp_image: segment 5: paddr=000a1df4 vaddr=50000000 size=0001ch (    28) load[0m
+[0;32mI (308) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (308) boot: Disabling RNG early entropy source...[0m
+[0;32mI (320) cpu_start: Multicore app[0m
+[0;32mI (328) cpu_start: Pro cpu start user code[0m
+[0;32mI (328) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (328) app_init: Application information:[0m
+[0;32mI (329) app_init: Project name:     modbus_master[0m
+[0;32mI (333) app_init: App version:      1[0m
+[0;32mI (336) app_init: Compile time:     May 19 2026 10:35:33[0m
+[0;32mI (341) app_init: ELF file SHA256:  2bf0a4c36...[0m
+[0;32mI (346) app_init: ESP-IDF:          v5.4.3[0m
+[0;32mI (350) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (353) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (357) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (361) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (368) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (373) heap_init: At 3FFB49B8 len 0002B648 (173 KiB): DRAM[0m
+[0;32mI (378) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (383) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (389) heap_init: At 4009071C len 0000F8E4 (62 KiB): IRAM[0m
+[0;32mI (395) spi_flash: detected chip: generic[0m
+[0;32mI (398) spi_flash: flash io: dio[0m
+[0;33mW (401) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (414) main_task: Started on CPU0[0m
+[0;32mI (424) main_task: Calling app_main()[0m
+[1;31mE (524) esp.emac: emac_esp32_init(428): reset timeout[0m
+[1;31mE (524) esp_eth: esp_eth_driver_install(228): init mac failed[0m
+[1;31mE (524) ethernet_init: eth_init_internal(338): Ethernet driver install failed[0m
+[0;32mI (524) gpio: GPIO[0]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (534) gpio: GPIO[18]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (544) gpio: GPIO[19]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (554) gpio: GPIO[21]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (554) gpio: GPIO[22]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (564) gpio: GPIO[23]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (574) gpio: GPIO[25]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (584) gpio: GPIO[26]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (594) gpio: GPIO[27]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[1;31mE (604) ethernet_init: ethernet_init_all(603): internal Ethernet init failed[0m
+[0;32mI (604) ethernet_init: All Ethernet devices were deinitialized[0m
+ESP_ERROR_CHECK failed: esp_err_t 0xffffffff (ESP_FAIL) at 0x400d9845
+file: "./main/network_eth.c" line 98
+func: network_eth_init_wait
+expression: ethernet_init_all(&eth_handles, &eth_port_cnt)
+
+abort() was called at PC 0x40088373 on core 0
+
+
+Backtrace: 0x40081d1d:0x3ffb6b70 0x4008837d:0x3ffb6b90 0x4008ee45:0x3ffb6bb0 0x40088373:0x3ffb6c20 0x400d9845:0x3ffb6c50 0x400d961b:0x3ffb6c90 0x4012e173:0x3ffb6cb0 0x40088e21:0x3ffb6ce0
+
+
+
+
+ELF file SHA256: 2bf0a4c36
+
+Rebooting...
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF v5.4.3 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 23 2026 23:45:25[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (33) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1ef0ch (126732) map[0m
+[0;32mI (131) esp_image: segment 1: paddr=0002ef34 vaddr=3ffb0000 size=010e4h (  4324) load[0m
+[0;32mI (133) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=600b8h (393400) map[0m
+[0;32mI (270) esp_image: segment 3: paddr=000900e0 vaddr=3ffb10e4 size=015e8h (  5608) load[0m
+[0;32mI (272) esp_image: segment 4: paddr=000916d0 vaddr=40080000 size=1071ch ( 67356) load[0m
+[0;32mI (300) esp_image: segment 5: paddr=000a1df4 vaddr=50000000 size=0001ch (    28) load[0m
+[0;32mI (308) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (308) boot: Disabling RNG early entropy source...[0m
+[0;32mI (320) cpu_start: Multicore app[0m
+[0;32mI (328) cpu_start: Pro cpu start user code[0m
+[0;32mI (328) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (329) app_init: Application information:[0m
+[0;32mI (329) app_init: Project name:     modbus_master[0m
+[0;32mI (333) app_init: App version:      1[0m
+[0;32mI (336) app_init: Compile time:     May 19 2026 10:35:33[0m
+[0;32mI (341) app_init: ELF file SHA256:  2bf0a4c36...[0m
+[0;32mI (346) app_init: ESP-IDF:          v5.4.3[0m
+[0;32mI (350) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (353) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (357) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (361) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (368) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (373) heap_init: At 3FFB49B8 len 0002B648 (173 KiB): DRAM[0m
+[0;32mI (378) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (383) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (389) heap_init: At 4009071C len 0000F8E4 (62 KiB): IRAM[0m
+[0;32mI (395) spi_flash: detected chip: generic[0m
+[0;32mI (398) spi_flash: flash io: dio[0m
+[0;33mW (401) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (414) main_task: Started on CPU0[0m
+[0;32mI (424) main_task: Calling app_main()[0m
+[1;31mE (524) esp.emac: emac_esp32_init(428): reset timeout[0m
+[1;31mE (524) esp_eth: esp_eth_driver_install(228): init mac failed[0m
+[1;31mE (524) ethernet_init: eth_init_internal(338): Ethernet driver install failed[0m
+[0;32mI (524) gpio: GPIO[0]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (534) gpio: GPIO[18]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (544) gpio: GPIO[19]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (554) gpio: GPIO[21]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (554) gpio: GPIO[22]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (564) gpio: GPIO[23]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (574) gpio: GPIO[25]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (584) gpio: GPIO[26]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (594) gpio: GPIO[27]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[1;31mE (604) ethernet_init: ethernet_init_all(603): internal Ethernet init failed[0m
+[0;32mI (604) ethernet_init: All Ethernet devices were deinitialized[0m
+ESP_ERROR_CHECK failed: esp_err_t 0xffffffff (ESP_FAIL) at 0x400d9845
+file: "./main/network_eth.c" line 98
+func: network_eth_init_wait
+expression: ethernet_init_all(&eth_handles, &eth_port_cnt)
+
+abort() was called at PC 0x40088373 on core 0
+
+
+Backtrace: 0x40081d1d:0x3ffb6b70 0x4008837d:0x3ffb6b90 0x4008ee45:0x3ffb6bb0 0x40088373:0x3ffb6c20 0x400d9845:0x3ffb6c50 0x400d961b:0x3ffb6c90 0x4012e173:0x3ffb6cb0 0x40088e21:0x3ffb6ce0
+
+
+
+
+ELF file SHA256: 2bf0a4c36
+
+Rebooting...
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF v5.4.3 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 23 2026 23:45:25[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (33) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1ef0ch (126732) map[0m
+[0;32mI (131) esp_image: segment 1: paddr=0002ef34 vaddr=3ffb0000 size=010e4h (  4324) load[0m
+[0;32mI (133) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=600b8h (393400) map[0m
+[0;32mI (270) esp_image: segment 3: paddr=000900e0 vaddr=3ffb10e4 size=015e8h (  5608) load[0m
+[0;32mI (272) esp_image: segment 4: paddr=000916d0 vaddr=40080000 size=1071ch ( 67356) load[0m
+[0;32mI (300) esp_image: segment 5: paddr=000a1df4 vaddr=50000000 size=0001ch (    28) load[0m
+[0;32mI (308) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (308) boot: Disabling RNG early entropy source...[0m
+[0;32mI (320) cpu_start: Multicore app[0m
+[0;32mI (328) cpu_start: Pro cpu start user code[0m
+[0;32mI (328) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (328) app_init: Application information:[0m
+[0;32mI (329) app_init: Project name:     modbus_master[0m
+[0;32mI (333) app_init: App version:      1[0m
+[0;32mI (336) app_init: Compile time:     May 19 2026 10:35:33[0m
+[0;32mI (341) app_init: ELF file SHA256:  2bf0a4c36...[0m
+[0;32mI (346) app_init: ESP-IDF:          v5.4.3[0m
+[0;32mI (350) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (353) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (357) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (361) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (368) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (373) heap_init: At 3FFB49B8 len 0002B648 (173 KiB): DRAM[0m
+[0;32mI (378) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (383) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (389) heap_init: At 4009071C len 0000F8E4 (62 KiB): IRAM[0m
+[0;32mI (395) spi_flash: detected chip: generic[0m
+[0;32mI (398) spi_flash: flash io: dio[0m
+[0;33mW (401) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (414) main_task: Started on CPU0[0m
+[0;32mI (424) main_task: Calling app_main()[0m
+[0;32mI (444) esp_eth.netif.netif_glue: 00:4b:12:53:37:f7[0m
+[0;32mI (444) esp_eth.netif.netif_glue: ethernet attached to netif[0m
+[0;32mI (2144) ethernet_init: Ethernet(LAN87XX[23,18]) Started[0m
+[0;32mI (2144) ethernet_init: Ethernet(LAN87XX[23,18]) Link Up[0m
+[0;32mI (2144) ethernet_init: Ethernet(LAN87XX[23,18]) HW Addr 00:4b:12:53:37:f7[0m
+[0;32mI (2144) NETWORK_ETH: Static IP configured: 192.168.137.5, netmask: 255.255.255.0, gw: 192.168.137.1[0m
+[0;32mI (2154) NETWORK_ETH: DNS Main set to: 8.8.8.8[0m
+[0;32mI (2154) esp_netif_handlers: eth ip: 192.168.137.5, mask: 255.255.255.0, gw: 192.168.137.1[0m
+[0;32mI (2164) NETWORK_ETH: Ethernet got IP: 192.168.137.5[0m
+[0;32mI (2174) TB_MQTT: Connecting to mqtt://52.73.3.142:1883[0m
+[0;32mI (2184) uart: queue free spaces: 20[0m
+[0;32mI (2234) MASTER: Master init OK - 50 params[0m
+[0;32mI (2334) MASTER: Start continuous polling - 50 CIDs across 5 slaves[

@@ -1,0 +1,43 @@
+{
+  "widget": {
+    "typeFullFqn": "tenant.modbus_rtu_gateway.modbus_rtu_gateway_5_slaves",
+    "type": "rpc",
+    "sizeX": 14,
+    "sizeY": 9,
+    "config": {
+      "targetDeviceAliases": [],
+      "showTitle": true,
+      "title": "Modbus RTU Gateway - 5 Slaves",
+      "dropShadow": true,
+      "enableFullscreen": true,
+      "showLegend": false,
+      "backgroundColor": "#ffffff",
+      "color": "rgba(0,0,0,0.87)",
+      "padding": "0px",
+      "settings": {
+        "requestTimeout": 5000
+      },
+      "actions": {},
+      "datasources": [],
+      "targetDevice": {
+        "type": "device",
+        "deviceId": "bd8db580-529d-11f1-aa03-0f0d95b4aecc"
+      }
+    },
+    "row": 0,
+    "col": 0,
+    "id": "6408a2ad-69fd-eb50-7f43-fafdb1ea490e"
+  },
+  "aliasesInfo": {
+    "datasourceAliases": {},
+    "targetDeviceAlias": null
+  },
+  "filtersInfo": {
+    "datasourceFilters": {}
+  },
+  "originalSize": {
+    "sizeX": 20,
+    "sizeY": 11
+  },
+  "originalColumns": 24
+}

@@ -1,0 +1,989 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x7 (DOWNLOAD_BOOT(UART0/UART1/SDIO_REI_REO_V2))
+waiting for download
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF v5.4.3 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 23 2026 23:45:25[0m
+[0;32mI (30) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (34) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1f588h (128392) map[0m
+[0;32mI (132) esp_image: segment 1: paddr=0002f5b0 vaddr=3ffb0000 size=00a68h (  2664) load[0m
+[0;32mI (133) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=63008h (405512) map[0m
+[0;32mI (274) esp_image: segment 3: paddr=00093030 vaddr=3ffb0a68 size=01c74h (  7284) load[0m
+[0;32mI (277) esp_image: segment 4: paddr=00094cac vaddr=40080000 size=10730h ( 67376) load[0m
+[0;32mI (304) esp_image: segment 5: paddr=000a53e4 vaddr=50000000 size=0001ch (    28) load[0m
+[0;32mI (313) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (313) boot: Disabling RNG early entropy source...[0m
+[0;32mI (325) cpu_start: Multicore app[0m
+[0;32mI (333) cpu_start: Pro cpu start user code[0m
+[0;32mI (333) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (333) app_init: Application information:[0m
+[0;32mI (333) app_init: Project name:     modbus_master[0m
+[0;32mI (338) app_init: App version:      1[0m
+[0;32mI (341) app_init: Compile time:     May 19 2026 12:46:25[0m
+[0;32mI (346) app_init: ELF file SHA256:  dda29e55b...[0m
+[0;32mI (350) app_init: ESP-IDF:          v5.4.3[0m
+[0;32mI (354) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (358) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (362) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (366) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (372) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (377) heap_init: At 3FFB49D8 len 0002B628 (173 KiB): DRAM[0m
+[0;32mI (383) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (388) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (394) heap_init: At 40090730 len 0000F8D0 (62 KiB): IRAM[0m
+[0;32mI (400) spi_flash: detected chip: generic[0m
+[0;32mI (402) spi_flash: flash io: dio[0m
+[0;33mW (405) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (418) main_task: Started on CPU0[0m
+[0;32mI (428) main_task: Calling app_main()[0m
+[1;31mE (528) esp.emac: emac_esp32_init(428): reset timeout[0m
+[1;31mE (528) esp_eth: esp_eth_driver_install(228): init mac failed[0m
+[1;31mE (528) ethernet_init: eth_init_internal(338): Ethernet driver install failed[0m
+[0;32mI (528) gpio: GPIO[0]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (538) gpio: GPIO[18]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (548) gpio: GPIO[19]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (558) gpio: GPIO[21]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (558) gpio: GPIO[22]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (568) gpio: GPIO[23]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (578) gpio: GPIO[25]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (588) gpio: GPIO[26]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (598) gpio: GPIO[27]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[1;31mE (608) ethernet_init: ethernet_init_all(603): internal Ethernet init failed[0m
+[0;32mI (608) ethernet_init: All Ethernet devices were deinitialized[0m
+ESP_ERROR_CHECK failed: esp_err_t 0xffffffff (ESP_FAIL) at 0x400d9c95
+file: "./main/network_eth.c" line 98
+func: network_eth_init_wait
+expression: ethernet_init_all(&eth_handles, &eth_port_cnt)
+
+abort() was called at PC 0x40088373 on core 0
+
+
+Backtrace: 0x40081d1d:0x3ffb6b90 0x4008837d:0x3ffb6bb0 0x4008ee45:0x3ffb6bd0 0x40088373:0x3ffb6c40 0x400d9c95:0x3ffb6c70 0x400d9a6b:0x3ffb6cb0 0x401310c3:0x3ffb6cd0 0x40088e21:0x3ffb6d00
+
+
+
+
+ELF file SHA256: dda29e55b
+
+Rebooting...
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF v5.4.3 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 23 2026 23:45:25[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (33) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1f588h (128392) map[0m
+[0;32mI (132) esp_image: segment 1: paddr=0002f5b0 vaddr=3ffb0000 size=00a68h (  2664) load[0m
+[0;32mI (133) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=63008h (405512) map[0m
+[0;32mI (274) esp_image: segment 3: paddr=00093030 vaddr=3ffb0a68 size=01c74h (  7284) load[0m
+[0;32mI (277) esp_image: segment 4: paddr=00094cac vaddr=40080000 size=10730h ( 67376) load[0m
+[0;32mI (304) esp_image: segment 5: paddr=000a53e4 vaddr=50000000 size=0001ch (    28) load[0m
+[0;32mI (312) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (313) boot: Disabling RNG early entropy source...[0m
+[0;32mI (325) cpu_start: Multicore app[0m
+[0;32mI (333) cpu_start: Pro cpu start user code[0m
+[0;32mI (333) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (333) app_init: Application information:[0m
+[0;32mI (333) app_init: Project name:     modbus_master[0m
+[0;32mI (338) app_init: App version:      1[0m
+[0;32mI (341) app_init: Compile time:     May 19 2026 12:46:25[0m
+[0;32mI (346) app_init: ELF file SHA256:  dda29e55b...[0m
+[0;32mI (350) app_init: ESP-IDF:          v5.4.3[0m
+[0;32mI (354) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (358) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (362) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (366) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (372) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (377) heap_init: At 3FFB49D8 len 0002B628 (173 KiB): DRAM[0m
+[0;32mI (383) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (388) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (393) heap_init: At 40090730 len 0000F8D0 (62 KiB): IRAM[0m
+[0;32mI (400) spi_flash: detected chip: generic[0m
+[0;32mI (402) spi_flash: flash io: dio[0m
+[0;33mW (405) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (418) main_task: Started on CPU0[0m
+[0;32mI (428) main_task: Calling app_main()[0m
+[1;31mE (528) esp.emac: emac_esp32_init(428): reset timeout[0m
+[1;31mE (528) esp_eth: esp_eth_driver_install(228): init mac failed[0m
+[1;31mE (528) ethernet_init: eth_init_internal(338): Ethernet driver install failed[0m
+[0;32mI (528) gpio: GPIO[0]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (538) gpio: GPIO[18]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (548) gpio: GPIO[19]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (558) gpio: GPIO[21]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (558) gpio: GPIO[22]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (568) gpio: GPIO[23]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (578) gpio: GPIO[25]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (588) gpio: GPIO[26]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (598) gpio: GPIO[27]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[1;31mE (608) ethernet_init: ethernet_init_all(603): internal Ethernet init failed[0m
+[0;32mI (608) ethernet_init: All Ethernet devices were deinitialized[0m
+ESP_ERROR_CHECK failed: esp_err_t 0xffffffff (ESP_FAIL) at 0x400d9c95
+file: "./main/network_eth.c" line 98
+func: network_eth_init_wait
+expression: ethernet_init_all(&eth_handles, &eth_port_cnt)
+
+abort() was called at PC 0x40088373 on core 0
+
+
+Backtrace: 0x40081d1d:0x3ffb6b90 0x4008837d:0x3ffb6bb0 0x4008ee45:0x3ffb6bd0 0x40088373:0x3ffb6c40 0x400d9c95:0x3ffb6c70 0x400d9a6b:0x3ffb6cb0 0x401310c3:0x3ffb6cd0 0x40088e21:0x3ffb6d00
+
+
+
+
+ELF file SHA256: dda29e55b
+
+Rebooting...
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF v5.4.3 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 23 2026 23:45:25[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (33) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1f588h (128392) map[0m
+[0;32mI (132) esp_image: segment 1: paddr=0002f5b0 vaddr=3ffb0000 size=00a68h (  2664) load[0m
+[0;32mI (133) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=63008h (405512) map[0m
+[0;32mI (274) esp_image: segment 3: paddr=00093030 vaddr=3ffb0a68 size=01c74h (  7284) load[0m
+[0;32mI (277) esp_image: segment 4: paddr=00094cac vaddr=40080000 size=10730h ( 67376) load[0m
+[0;32mI (304) esp_image: segment 5: paddr=000a53e4 vaddr=50000000 size=0001ch (    28) load[0m
+[0;32mI (312) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (313) boot: Disabling RNG early entropy source...[0m
+[0;32mI (325) cpu_start: Multicore app[0m
+[0;32mI (333) cpu_start: Pro cpu start user code[0m
+[0;32mI (333) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (333) app_init: Application information:[0m
+[0;32mI (333) app_init: Project name:     modbus_master[0m
+[0;32mI (338) app_init: App version:      1[0m
+[0;32mI (341) app_init: Compile time:     May 19 2026 12:46:25[0m
+[0;32mI (346) app_init: ELF file SHA256:  dda29e55b...[0m
+[0;32mI (350) app_init: ESP-IDF:          v5.4.3[0m
+[0;32mI (354) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (358) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (362) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (366) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (372) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (377) heap_init: At 3FFB49D8 len 0002B628 (173 KiB): DRAM[0m
+[0;32mI (383) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (388) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (393) heap_init: At 40090730 len 0000F8D0 (62 KiB): IRAM[0m
+[0;32mI (400) spi_flash: detected chip: generic[0m
+[0;32mI (402) spi_flash: flash io: dio[0m
+[0;33mW (405) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (418) main_task: Started on CPU0[0m
+[0;32mI (428) main_task: Calling app_main()[0m
+[1;31mE (528) esp.emac: emac_esp32_init(428): reset timeout[0m
+[1;31mE (528) esp_eth: esp_eth_driver_install(228): init mac failed[0m
+[1;31mE (528) ethernet_init: eth_init_internal(338): Ethernet driver install failed[0m
+[0;32mI (528) gpio: GPIO[0]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (538) gpio: GPIO[18]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (548) gpio: GPIO[19]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (558) gpio: GPIO[21]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (558) gpio: GPIO[22]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (568) gpio: GPIO[23]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (578) gpio: GPIO[25]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (588) gpio: GPIO[26]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (598) gpio: GPIO[27]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[1;31mE (608) ethernet_init: ethernet_init_all(603): internal Ethernet init failed[0m
+[0;32mI (608) ethernet_init: All Ethernet devices were deinitialized[0m
+ESP_ERROR_CHECK failed: esp_err_t 0xffffffff (ESP_FAIL) at 0x400d9c95
+file: "./main/network_eth.c" line 98
+func: network_eth_init_wait
+expression: ethernet_init_all(&eth_handles, &eth_port_cnt)
+
+abort() was called at PC 0x40088373 on core 0
+
+
+Backtrace: 0x40081d1d:0x3ffb6b90 0x4008837d:0x3ffb6bb0 0x4008ee45:0x3ffb6bd0 0x40088373:0x3ffb6c40 0x400d9c95:0x3ffb6c70 0x400d9a6b:0x3ffb6cb0 0x401310c3:0x3ffb6cd0 0x40088e21:0x3ffb6d00
+
+
+
+
+ELF file SHA256: dda29e55b
+
+Rebooting...
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF v5.4.3 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 23 2026 23:45:25[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (33) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1f588h (128392) map[0m
+[0;32mI (132) esp_image: segment 1: paddr=0002f5b0 vaddr=3ffb0000 size=00a68h (  2664) load[0m
+[0;32mI (133) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=63008h (405512) map[0m
+[0;32mI (274) esp_image: segment 3: paddr=00093030 vaddr=3ffb0a68 size=01c74h (  7284) load[0m
+[0;32mI (277) esp_image: segment 4: paddr=00094cac vaddr=40080000 size=10730h ( 67376) load[0m
+[0;32mI (304) esp_image: segment 5: paddr=000a53e4 vaddr=50000000 size=0001ch (    28) load[0m
+[0;32mI (312) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (313) boot: Disabling RNG early entropy source...[0m
+[0;32mI (325) cpu_start: Multicore app[0m
+[0;32mI (333) cpu_start: Pro cpu start user code[0m
+[0;32mI (333) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (333) app_init: Application information:[0m
+[0;32mI (333) app_init: Project name:     modbus_master[0m
+[0;32mI (338) app_init: App version:      1[0m
+[0;32mI (341) app_init: Compile time:     May 19 2026 12:46:25[0m
+[0;32mI (346) app_init: ELF file SHA256:  dda29e55b...[0m
+[0;32mI (350) app_init: ESP-IDF:          v5.4.3[0m
+[0;32mI (354) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (358) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (362) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (366) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (372) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (377) heap_init: At 3FFB49D8 len 0002B628 (173 KiB): DRAM[0m
+[0;32mI (383) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (388) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (393) heap_init: At 40090730 len 0000F8D0 (62 KiB): IRAM[0m
+[0;32mI (400) spi_flash: detected chip: generic[0m
+[0;32mI (402) spi_flash: flash io: dio[0m
+[0;33mW (405) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (418) main_task: Started on CPU0[0m
+[0;32mI (428) main_task: Calling app_main()[0m
+[1;31mE (528) esp.emac: emac_esp32_init(428): reset timeout[0m
+[1;31mE (528) esp_eth: esp_eth_driver_install(228): init mac failed[0m
+[1;31mE (528) ethernet_init: eth_init_internal(338): Ethernet driver install failed[0m
+[0;32mI (528) gpio: GPIO[0]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (538) gpio: GPIO[18]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (548) gpio: GPIO[19]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (558) gpio: GPIO[21]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (558) gpio: GPIO[22]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (568) gpio: GPIO[23]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (578) gpio: GPIO[25]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (588) gpio: GPIO[26]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (598) gpio: GPIO[27]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[1;31mE (608) ethernet_init: ethernet_init_all(603): internal Ethernet init failed[0m
+[0;32mI (608) ethernet_init: All Ethernet devices were deinitialized[0m
+ESP_ERROR_CHECK failed: esp_err_t 0xffffffff (ESP_FAIL) at 0x400d9c95
+file: "./main/network_eth.c" line 98
+func: network_eth_init_wait
+expression: ethernet_init_all(&eth_handles, &eth_port_cnt)
+
+abort() was called at PC 0x40088373 on core 0
+
+
+Backtrace: 0x40081d1d:0x3ffb6b90 0x4008837d:0x3ffb6bb0 0x4008ee45:0x3ffb6bd0 0x40088373:0x3ffb6c40 0x400d9c95:0x3ffb6c70 0x400d9a6b:0x3ffb6cb0 0x401310c3:0x3ffb6cd0 0x40088e21:0x3ffb6d00
+
+
+
+
+ELF file SHA256: dda29e55b
+
+Rebooting...
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF v5.4.3 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 23 2026 23:45:25[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (33) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1f588h (128392) map[0m
+[0;32mI (132) esp_image: segment 1: paddr=0002f5b0 vaddr=3ffb0000 size=00a68h (  2664) load[0m
+[0;32mI (133) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=63008h (405512) map[0m
+[0;32mI (274) esp_image: segment 3: paddr=00093030 vaddr=3ffb0a68 size=01c74h (  7284) load[0m
+[0;32mI (277) esp_image: segment 4: paddr=00094cac vaddr=40080000 size=10730h ( 67376) load[0m
+[0;32mI (304) esp_image: segment 5: paddr=000a53e4 vaddr=50000000 size=0001ch (    28) load[0m
+[0;32mI (312) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (313) boot: Disabling RNG early entropy source...[0m
+[0;32mI (325) cpu_start: Multicore app[0m
+[0;32mI (333) cpu_start: Pro cpu start user code[0m
+[0;32mI (333) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (333) app_init: Application information:[0m
+[0;32mI (333) app_init: Project name:     modbus_master[0m
+[0;32mI (338) app_init: App version:      1[0m
+[0;32mI (341) app_init: Compile time:     May 19 2026 12:46:25[0m
+[0;32mI (346) app_init: ELF file SHA256:  dda29e55b...[0m
+[0;32mI (350) app_init: ESP-IDF:          v5.4.3[0m
+[0;32mI (354) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (358) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (362) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (366) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (372) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (377) heap_init: At 3FFB49D8 len 0002B628 (173 KiB): DRAM[0m
+[0;32mI (383) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (388) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (393) heap_init: At 40090730 len 0000F8D0 (62 KiB): IRAM[0m
+[0;32mI (400) spi_flash: detected chip: generic[0m
+[0;32mI (402) spi_flash: flash io: dio[0m
+[0;33mW (405) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (418) main_task: Started on CPU0[0m
+[0;32mI (428) main_task: Calling app_main()[0m
+[0;32mI (468) esp_eth.netif.netif_glue: 00:4b:12:53:37:f7[0m
+[0;32mI (468) esp_eth.netif.netif_glue: ethernet attached to netif[0m
+[0;32mI (2268) ethernet_init: Ethernet(LAN87XX[23,18]) Started[0m
+[0;32mI (2268) ethernet_init: Ethernet(LAN87XX[23,18]) Link Up[0m
+[0;32mI (2268) ethernet_init: Ethernet(LAN87XX[23,18]) HW Addr 00:4b:12:53:37:f7[0m
+[0;32mI (2268) NETWORK_ETH: Static IP configured: 192.168.137.5, netmask: 255.255.255.0, gw: 192.168.137.1[0m
+[0;32mI (2278) NETWORK_ETH: DNS Main set to: 192.168.137.1[0m
+[0;32mI (2278) esp_netif_handlers: eth ip: 192.168.137.5, mask: 255.255.255.0, gw: 192.168.137.1[0m
+[0;32mI (2288) NETWORK_ETH: Ethernet got IP: 192.168.137.5[0m
+[0;32mI (2298) uart: queue free spaces: 20[0m
+[0;32mI (2348) MASTER: Master init OK - 50 params[0m
+[0;32mI (2348) TB_MQTT: Connecting to mqtt://mqtt.thingsboard.cloud:1883[0m
+[0;32mI (2448) MASTER: Start continuous polling - 50 CIDs across 5 slaves[0m
+[0;32mI (2458) MASTER: Slave#1 CID0 S1_ES35_Temperature        =   25.300 C      (raw=253)[0m
+[0;32mI (2478) MASTER: Slave#1 CID1 S1_ES35_Humidity           =   64.100 %rH    (raw=641)[0m
+[0;32mI (2498) MASTER: Slave#1 CID2 S1_ES35_AlarmTempHi        =   35.000 C      (raw=350)[0m
+[0;32mI (2508) MASTER: Slave#1 CID3 S1_ES35_AlarmTempLo        =   18.000 C      (raw=180)[0m
+[0;32mI (2538) MASTER: Slave#1 CID4 S1_ES35_SlaveAddrCfg       =    1.000 --     (raw=1)[0m
+[0;32mI (2558) MASTER: Slave#2 CID5 S2_PM2133_VoltA            =  220.500 V     [0m
+[0;32mI (2578) MASTER: Slave#2 CID6 S2_PM2133_VoltB            =  221.100 V     [0m
+[0;32mI (2598) MASTER: Slave#2 CID7 S2_PM2133_VoltC            =  219.800 V     [0m
+[0;32mI (2608) MASTER: Slave#2 CID8 S2_PM2133_CurrA            =   12.400 A     [0m
+[0;32mI (2628) MASTER: Slave#2 CID9 S2_PM2133_CurrB            =   11.900 A     [0m
+[0;32mI (2648) MASTER: Slave#2 CID10 S2_PM2133_CurrC            =   12.100 A     [0m
+[0;32mI (2658) MASTER: Slave#2 CID11 S2_PM2133_ActivePwrTotal   =    7.850 kW    [0m
+[0;32mI (2678) MASTER: Slave#2 CID12 S2_PM2133_ReactPwrTotal    =    1.200 kVAR  [0m
+[0;32mI (2698) MASTER: Slave#2 CID13 S2_PM2133_ApparPwrTotal    =    8.100 kVA   [0m
+[0;32mI (2708) MASTER: Slave#2 CID14 S2_PM2133_PFTotal          =    0.970 PF    [0m
+[0;32mI (2728) MASTER: Slave#2 CID15 S2_PM2133_Frequency        =   50.000 Hz    [0m
+[0;32mI (2758) MASTER: Slave#2 CID16 S2_PM2133_EnergyKWh        = 12345.600 kWh   [0m
+[0;32mI (2798) MASTER: Slave#2 CID17 S2_PM2133_CT_Ratio         =  100.000 --     (raw=100)[0m
+[0;32mI (2808) MASTER: Slave#2 CID18 S2_PM2133_ResetEnergy      =    0.000 --     (raw=0)[0m
+[0;32mI (2828) MASTER: Slave#3 CID19 S3_VFD_OutputFreq          =   50.000 Hz     (raw=5000)[0m
+[0;32mI (2858) MASTER: Slave#3 CID20 S3_VFD_OutputCurr          =   12.300 A      (raw=123)[0m
+[0;32mI (2878) MASTER: Slave#3 CID21 S3_VFD_DcBusVolt           =  540.000 V      (raw=540)[0m
+[0;32mI (2908) MASTER: Slave#3 CID22 S3_VFD_OutputTorque        =   82.500 %      (raw=825)[0m
+[0;32mI (2928) MASTER: Slave#3 CID23 S3_VFD_FreqSetpoint        =   50.000 Hz     (raw=5000)[0m
+[0;32mI (2958) MASTER: Slave#3 CID24 S3_VFD_AccelTime           =   10.000 s      (raw=100)[0m
+[0;32mI (2988) MASTER: Slave#3 CID25 S3_VFD_DecelTime           =   10.000 s      (raw=100)[0m
+[0;32mI (3028) MASTER: Slave#3 CID26 S3_VFD_MaxFreq             =   60.000 Hz     (raw=6000)[0m
+[0;32mI (3058) MASTER: Slave#3 CID27 S3_VFD_RunStop             = ON (0x01)[0m
+[0;32mI (3088) MASTER: Slave#3 CID28 S3_VFD_FwdRev              = OFF (0x00)[0m
+[0;32mI (3128) MASTER: Slave#3 CID29 S3_VFD_FaultReset          = OFF (0x00)[0m
+[0;32mI (3148) MASTER: Slave#3 CID30 S3_VFD_IsRunning           = ON (0x01)[0m
+[0;32mI (3178) MASTER: Slave#3 CID31 S3_VFD_AtSpeed             = ON (0x01)[0m
+[0;32mI (3208) MASTER: Slave#3 CID32 S3_VFD_FaultActive         = OFF (0x00)[0m
+[0;32mI (3228) MASTER: Slave#4 CID33 S4_ADAM_DO_Ch0             = ON (0x01)[0m
+[0;32mI (3258) MASTER: Slave#4 CID34 S4_ADAM_DO_Ch1             = OFF (0x00)[0m
+[0;32mI (3278) MASTER: Slave#4 CID35 S4_ADAM_DO_Ch2             = ON (0x01)[0m
+[0;32mI (3298) MASTER: Slave#4 CID36 S4_ADAM_DI_Ch0             = ON (0x01)[0m
+[0;32mI (3308) MASTER: Slave#4 CID37 S4_ADAM_DI_Ch1             = OFF (0x00)[0m
+[0;32mI (3328) MASTER: Slave#4 CID38 S4_ADAM_DI_Ch2             = ON (0x01)[0m
+[0;32mI (3358) MASTER: Slave#4 CID39 S4_ADAM_WatchdogEn         =    1.000 --     (raw=1)[0m
+[0;32mI (3388) MASTER: Slave#4 CID40 S4_ADAM_WatchdogTimeout    =   30.000 s      (raw=30)[0m
+[0;32mI (3408) MASTER: Slave#5 CID41 S5_Moxa_AI_Ch0             =    6.000 mA     (raw=8192)[0m
+[0;32mI (3438) MASTER: Slave#5 CID42 S5_Moxa_AI_Ch1             =   10.000 mA     (raw=24576)[0m
+[0;32mI (3478) MASTER: Slave#5 CID43 S5_Moxa_AI_Ch2             =   14.000 mA     (raw=40960)[0m
+[0;32mI (3508) MASTER: Slave#5 CID44 S5_Moxa_AI_Ch3             =   18.000 mA     (raw=57344)[0m
+[0;32mI (3528) MASTER: Slave#5 CID45 S5_Moxa_DO_Ch0             = ON (0x01)[0m
+[0;32mI (3558) MASTER: Slave#5 CID46 S5_Moxa_DO_Ch1             = OFF (0x00)[0m
+[0;32mI (3588) MASTER: Slave#5 CID47 S5_Moxa_DI_Ch0             = ON (0x01)[0m
+[0;32mI (3628) MASTER: Slave#5 CID48 S5_Moxa_DI_Ch1             = ON (0x01)[0m
+[0;32mI (3648) MASTER: Slave#5 CID49 S5_Moxa_DI_Ch2             = OFF (0x00)[0m
+[0;32mI (5088) TB_MQTT: Connected to ThingsBoard MQTT[0m
+[0;32mI (5098) TB_MQTT: Subscribed to RPC topic v1/devices/me/rpc/request/+[0m
+[0;32mI (8438) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (8448) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (8488) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (8528) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":1.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (8548) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (15978) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (15998) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (16028) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (16068) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":1.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (16088) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (23678) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (23688) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (23728) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (23758) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":1.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (23778) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (27708) TB_MQTT: RPC request 23: {"method":"setAdamDO","params":{"channel":0,"value":true}}[0m
+[0;32mI (27738) MASTER: RPC write OK: CID33 S4_ADAM_DO_Ch0 = 1.000[0m
+[0;32mI (27738) TB_MQTT: RPC response v1/devices/me/rpc/response/23: {"success":true,"method":"setAdamDO"}[0m
+[0;32mI (28828) TB_MQTT: RPC request 24: {"method":"setAdamDO","params":{"channel":0,"value":false}}[0m
+[0;32mI (28888) MASTER: RPC write OK: CID33 S4_ADAM_DO_Ch0 = 0.000[0m
+[0;32mI (28888) TB_MQTT: RPC response v1/devices/me/rpc/response/24: {"success":true,"method":"setAdamDO"}[0m
+[0;32mI (29198) MASTER: Slave#4 CID33 S4_ADAM_DO_Ch0             = OFF (0x00)[0m
+[0;32mI (31698) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (31708) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (31748) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (31778) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (31798) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (39848) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (39858) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (39898) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (39928) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (39958) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (48028) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (48038) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (48078) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (48108) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (48128) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (52838) TB_MQTT: RPC request 25: {"method":"setAdamDO","params":{"channel":2,"value":false}}[0m
+[0;32mI (52868) MASTER: RPC write OK: CID35 S4_ADAM_DO_Ch2 = 0.000[0m
+[0;32mI (52878) TB_MQTT: RPC response v1/devices/me/rpc/response/25: {"success":true,"method":"setAdamDO"}[0m
+[0;32mI (53708) MASTER: Slave#4 CID35 S4_ADAM_DO_Ch2             = OFF (0x00)[0m
+[0;32mI (56138) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (56148) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (56188) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (56218) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":0.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (56238) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (64278) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (64288) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (64328) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (64368) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":0.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (64388) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (72358) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (72368) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (72408) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (72438) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":0.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (72468) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (78928) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (78938) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (78978) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (79008) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":0.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (79038) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (86398) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (86408) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (86448) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (86478) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":0.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (86498) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (93278) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (93288) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (93328) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (93368) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":0.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (93388) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (100008) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (100028) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (100058) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (100098) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":0.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (100118) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (105978) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (105988) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (106028) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (106068) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":0.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (106088) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (112478) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (112488) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (112528) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (112568) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":0.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (112588) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (117858) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (117878) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (117908) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (117948) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":0.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (117968) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (123828) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (123838) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (123878) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (123918) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":0.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (123938) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[1;31mE (129728) MB_CONTROLLER_MASTER: mbc_master_get_parameter(75): Master get parameter failure, error=(0x107) (ESP_ERR_TIMEOUT).[0m
+[1;31mE (129728) MASTER: Slave#4 CID33 (S4_ADAM_DO_Ch0) read FAIL 0x107 (ESP_ERR_TIMEOUT)[0m
+[1;31mE (130138) MB_CONTROLLER_MASTER: mbc_master_get_parameter(75): Master get parameter failure, error=(0x107) (ESP_ERR_TIMEOUT).[0m
+[1;31mE (130138) MASTER: Slave#4 CID34 (S4_ADAM_DO_Ch1) read FAIL 0x107 (ESP_ERR_TIMEOUT)[0m
+[1;31mE (130538) MB_CONTROLLER_MASTER: mbc_master_get_parameter(75): Master get parameter failure, error=(0x107) (ESP_ERR_TIMEOUT).[0m
+[1;31mE (130548) MASTER: Slave#4 CID35 (S4_ADAM_DO_Ch2) read FAIL 0x107 (ESP_ERR_TIMEOUT)[0m
+[1;31mE (130948) MB_CONTROLLER_MASTER: mbc_master_get_parameter(75): Master get parameter failure, error=(0x107) (ESP_ERR_TIMEOUT).[0m
+[1;31mE (130948) MASTER: Slave#4 CID36 (S4_ADAM_DI_Ch0) read FAIL 0x107 (ESP_ERR_TIMEOUT)[0m
+[1;31mE (131358) MB_CONTROLLER_MASTER: mbc_master_get_parameter(75): Master get parameter failure, error=(0x107) (ESP_ERR_TIMEOUT).[0m
+[1;31mE (131358) MASTER: Slave#4 CID37 (S4_ADAM_DI_Ch1) read FAIL 0x107 (ESP_ERR_TIMEOUT)[0m
+[1;31mE (131768) MB_CONTROLLER_MASTER: mbc_master_get_parameter(75): Master get parameter failure, error=(0x107) (ESP_ERR_TIMEOUT).[0m
+[1;31mE (131768) MASTER: Slave#4 CID38 (S4_ADAM_DI_Ch2) read FAIL 0x107 (ESP_ERR_TIMEOUT)[0m
+[1;31mE (132178) MB_CONTROLLER_MASTER: mbc_master_get_parameter(75): Master get parameter failure, error=(0x107) (ESP_ERR_TIMEOUT).[0m
+[1;31mE (132178) MASTER: Slave#4 CID39 (S4_ADAM_WatchdogEn) read FAIL 0x107 (ESP_ERR_TIMEOUT)[0m
+[1;31mE (132588) MB_CONTROLLER_MASTER: mbc_master_get_parameter(75): Master get parameter failure, error=(0x107) (ESP_ERR_TIMEOUT).[0m
+[1;31mE (132588) MASTER: Slave#4 CID40 (S4_ADAM_WatchdogTimeout) read FAIL 0x107 (ESP_ERR_TIMEOUT)[0m
+[1;31mE (132998) MB_CONTROLLER_MASTER: mbc_master_get_parameter(75): Master get parameter failure, error=(0x107) (ESP_ERR_TIMEOUT).[0m
+[1;31mE (132998) MASTER: Slave#5 CID41 (S5_Moxa_AI_Ch0) read FAIL 0x107 (ESP_ERR_TIMEOUT)[0m
+[1;31mE (133408) MB_CONTROLLER_MASTER: mbc_master_get_parameter(75): Master get parameter failure, error=(0x107) (ESP_ERR_TIMEOUT).[0m
+[1;31mE (133408) MASTER: Slave#5 CID42 (S5_Moxa_AI_Ch1) read FAIL 0x107 (ESP_ERR_TIMEOUT)[0m
+[1;31mE (133818) MB_CONTROLLER_MASTER: mbc_master_get_parameter(75): Master get parameter failure, error=(0x107) (ESP_ERR_TIMEOUT).[0m
+[1;31mE (133818) MASTER: Slave#5 CID43 (S5_Moxa_AI_Ch2) read FAIL 0x107 (ESP_ERR_TIMEOUT)[0m
+[1;31mE (134218) MB_CONTROLLER_MASTER: mbc_master_get_parameter(75): Master get parameter failure, error=(0x107) (ESP_ERR_TIMEOUT).[0m
+[1;31mE (134218) MASTER: Slave#5 CID44 (S5_Moxa_AI_Ch3) read FAIL 0x107 (ESP_ERR_TIMEOUT)[0m
+[1;31mE (134628) MB_CONTROLLER_MASTER: mbc_master_get_parameter(75): Master get parameter failure, error=(0x107) (ESP_ERR_TIMEOUT).[0m
+[1;31mE (134628) MASTER: Slave#5 CID45 (S5_Moxa_DO_Ch0) read FAIL 0x107 (ESP_ERR_TIMEOUT)[0m
+[1;31mE (135038) MB_CONTROLLER_MASTER: mbc_master_get_parameter(75): Master get parameter failure, error=(0x107) (ESP_ERR_TIMEOUT).[0m
+[1;31mE (135038) MASTER: Slave#5 CID46 (S5_Moxa_DO_Ch1) read FAIL 0x107 (ESP_ERR_TIMEOUT)[0m
+[1;31mE (135448) MB_CONTROLLER_MASTER: mbc_master_get_parameter(75): Master get parameter failure, error=(0x107) (ESP_ERR_TIMEOUT).[0m
+[1;31mE (135448) MASTER: Slave#5 CID47 (S5_Moxa_DI_Ch0) read FAIL 0x107 (ESP_ERR_TIMEOUT)[0m
+[0;32mI (135498) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (135508) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (135548) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (135578) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":0.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (135598) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (137138) MASTER: Slave#4 CID33 S4_ADAM_DO_Ch0             = ON (0x01)[0m
+[0;32mI (137188) MASTER: Slave#4 CID35 S4_ADAM_DO_Ch2             = ON (0x01)[0m
+[0;32mI (142488) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (142498) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (142538) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (142568) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":1.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (142588) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (150568) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (150578) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (150618) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (150648) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":1.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (150668) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (156498) TB_MQTT: RPC request 26: {"method":"setAdamDO","params":{"channel":0,"value":false}}[0m
+[0;32mI (156538) MASTER: RPC write OK: CID33 S4_ADAM_DO_Ch0 = 0.000[0m
+[0;32mI (156538) TB_MQTT: RPC response v1/devices/me/rpc/response/26: {"success":true,"method":"setAdamDO"}[0m
+[0;32mI (158018) MASTER: Slave#4 CID33 S4_ADAM_DO_Ch0             = OFF (0x00)[0m
+[0;32mI (158508) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (158518) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (158558) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (158588) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (158618) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (166628) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (166638) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (166678) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (166708) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (166728) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (172328) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (172338) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (172378) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (172408) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (172428) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (179848) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (179858) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (179898) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (179928) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (179948) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (186378) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (186388) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (186428) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (186458) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (186478) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (193688) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (193708) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (193738) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (193778) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (193798) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (201448) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (201458) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (201498) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (201538) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (201558) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (208668) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (208678) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (208718) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (208748) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (208768) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (216728) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (216738) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (216778) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (216808) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (216828) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (224828) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (224838) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (224878) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (224918) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (224938) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (232868) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (232878) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (232918) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (232948) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (232968) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (240748) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (240758) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (240798) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (240828) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (240858) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (248668) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (248688) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (248718) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (248758) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (248778) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (254108) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (254118) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (254158) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (254188) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (254208) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (258498) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (258518) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (258548) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (258588) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (258608) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (264768) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (264778) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (264818) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (264848) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (264868) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (270878) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (270898) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (270928) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (270968) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (270988) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (278878) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (278888) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (278928) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (278958) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (278978) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (286928) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (286938) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (286978) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (287008) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (287028) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (294988) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (294998) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (295038) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (295078) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (295098) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (302488) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (302508) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (302538) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (302578) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (302598) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (309788) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (309808) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (309838) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (309878) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (309898) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (315358) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (315368) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (315408) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (315448) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (315468) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (322848) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (322858) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (322898) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (322928) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (322948) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (329338) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (329348) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (329388) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (329418) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (329438) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (335908) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (335918) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (335958) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (335988) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (336018) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (343138) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (343148) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (343188) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (343228) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (343248) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (349328) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (349338) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (349378) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (349408) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (349428) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (356878) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (356888) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (356928) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (356968) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (356988) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (363718) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (363728) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (363768) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (363808) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (363828) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (371158) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (371168) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (372058) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (372088) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (372108) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (379238) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (379248) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (379288) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (379318) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (379338) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (386488) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (386498) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (386538) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (386568) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (386588) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (393908) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (393918) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (393958) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (393988) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (394018) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (400408) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (400428) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (400458) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (400498) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (400518) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (407428) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (407438) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (407478) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (407508) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (407538) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (412448) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (412458) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (412498) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (412528) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (412548) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (417648) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (417658) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (417698) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (417728) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (417748) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (423428) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (423438) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (423478) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (423508) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (423538) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (429298) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (429308) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (429348) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (429378) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (429398) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (435298) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (435308) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (435348) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (435378) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (435398) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (440668) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (440678) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (440718) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (440748) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (440768) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (447378) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (447388) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (447428) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (447468) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (447488) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (453008) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (453028) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (453058) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (453098) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (453118) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (457778) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (457788) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (457828) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (457858) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (457888) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (462828) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (462848) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (462878) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (462918) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (462938) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (469728) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (469738) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (469778) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (469808) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (469838) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (476248) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (476258) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (476308) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (476338) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (476358) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (484388) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (484408) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (484438) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (484478) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (484498) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (491338) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (491348) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (491388) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (491418) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (491438) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+����������������������������������������������������������������blished: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}
+[0;32mI (499608) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (499648) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (499688) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (499708) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (505638) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (505648) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (505688) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (505718) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (505738) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (512988) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (513008) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (513038) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (513078) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (513098) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (520298) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (520308) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (520348) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (520378) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (520398) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (527398) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (527418) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (527448) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (527488) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (527508) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (535468) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (535478) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (535518) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (535548) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (535568) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (543048) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (543058) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (543098) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (543128) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (543148) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (550308) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (550328) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (550358) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (550398) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (550418) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (558558) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (558568) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (558608) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (558648) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (558668) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (566218) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (566238) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (566278) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (566308) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (566328) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (573968) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (573978) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (574018) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (574048) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (574078) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (582258) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (582278) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (582308) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (582348) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (582368) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (590028) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (590038) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (590078) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (590108) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (590128) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (598138) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (598158) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (598188) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (598228) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (598248) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (606058) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (606068) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (606108) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (606148) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (606168) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (613408) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (613428) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (613458) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (613498) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (613518) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (620428) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (620438) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (620478) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (620508) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (620528) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (628378) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (628388) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (628428) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (628458) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (628478) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (636228) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (636238) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (636278) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (636308) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (636338) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (644198) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (644208) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (644248) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (644278) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (644298) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (650848) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (650858) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (650898) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (650938) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (650958) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (656528) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (656538) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (656578) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (656608) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (656638) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (664278) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (664288) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (664328) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (664358) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (664378) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (672108) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (672118) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (672158) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.500,"S3_VFD_FreqSetpoint":50.000,"S3_VFD_AccelTime":10.000,"S3_VFD_DecelTime":10.000,"S3_VFD_MaxFreq":60.000,"S3_VFD_RunStop":1.000,"S3_VFD_FwdRev":0.000,"S3_VFD_FaultReset":0.000,"S3_VFD_IsRunning":1.000,"S3_VFD_AtSpeed":1.000,"S3_VFD_FaultActive":0.000}[0m
+[0;32mI (672188) TB_MQTT: Telemetry published: {"S4_ADAM_DO_Ch0":0.000,"S4_ADAM_DO_Ch1":0.000,"S4_ADAM_DO_Ch2":1.000,"S4_ADAM_DI_Ch0":1.000,"S4_ADAM_DI_Ch1":0.000,"S4_ADAM_DI_Ch2":1.000,"S4_ADAM_WatchdogEn":1.000,"S4_ADAM_WatchdogTimeout":30.000}[0m
+[0;32mI (672208) TB_MQTT: Telemetry published: {"S5_Moxa_AI_Ch0":6.000,"S5_Moxa_AI_Ch1":10.000,"S5_Moxa_AI_Ch2":14.000,"S5_Moxa_AI_Ch3":18.000,"S5_Moxa_DO_Ch0":1.000,"S5_Moxa_DO_Ch1":0.000,"S5_Moxa_DI_Ch0":1.000,"S5_Moxa_DI_Ch1":1.000,"S5_Moxa_DI_Ch2":0.000}[0m
+[0;32mI (680338) TB_MQTT: Telemetry published: {"Temperature":25.300,"Humidity":64.100,"S1_ES35_Temperature":25.300,"S1_ES35_Humidity":64.100,"S1_ES35_AlarmTempHi":35.000,"S1_ES35_AlarmTempLo":18.000,"S1_ES35_SlaveAddrCfg":1.000}[0m
+[0;32mI (680358) TB_MQTT: Telemetry published: {"S2_PM2133_VoltA":220.500,"S2_PM2133_VoltB":221.100,"S2_PM2133_VoltC":219.800,"S2_PM2133_CurrA":12.400,"S2_PM2133_CurrB":11.900,"S2_PM2133_CurrC":12.100,"S2_PM2133_ActivePwrTotal":7.850,"S2_PM2133_ReactPwrTotal":1.200,"S2_PM2133_ApparPwrTotal":8.100,"S2_PM2133_PFTotal":0.970,"S2_PM2133_Frequency":50.000,"S2_PM2133_EnergyKWh":12345.600,"S2_PM2133_CT_Ratio":100.000,"S2_PM2133_ResetEnergy":0.000}[0m
+[0;32mI (680388) TB_MQTT: Telemetry published: {"S3_VFD_OutputFreq":50.000,"S3_VFD_OutputCurr":12.300,"S3_VFD_DcBusVolt":540.000,"S3_VFD_OutputTorque":82.50

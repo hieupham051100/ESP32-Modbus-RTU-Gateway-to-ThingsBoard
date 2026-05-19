@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "D:\ESP32_IDF\ESP_IDF_ENV\Espressif\frameworks\esp-idf-v5.4.3\components\esp_rom\gen_gdbinit.py", line 72, in <module>
+    gdbinit_lines = generate_gdbinit_rom_add_symbols(target)
+  File "D:\ESP32_IDF\ESP_IDF_ENV\Espressif\frameworks\esp-idf-v5.4.3\components\esp_rom\gen_gdbinit.py", line 32, in generate_gdbinit_rom_add_symbols
+    raise EnvironmentError(
+        'ESP_ROM_ELF_DIR environment variable is not defined. Please try to run IDF "install" and "export" scripts.')
+OSError: ESP_ROM_ELF_DIR environment variable is not defined. Please try to run IDF "install" and "export" scripts.
+CMake Warning at D:/ESP32_IDF/ESP_IDF_ENV/Espressif/frameworks/esp-idf-v5.4.3/tools/cmake/gdbinit.cmake:52 (message):
+  Error while generating esp_rom gdbinit
+Call Stack (most recent call first):
+  D:/ESP32_IDF/ESP_IDF_ENV/Espressif/frameworks/esp-idf-v5.4.3/tools/cmake/project.cmake:356 (__generate_gdbinit)
+  D:/ESP32_IDF/ESP_IDF_ENV/Espressif/frameworks/esp-idf-v5.4.3/tools/cmake/project.cmake:941 (__project_info)
+  CMakeLists.txt:6 (project)
+
+

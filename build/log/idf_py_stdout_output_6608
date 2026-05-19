@@ -1,0 +1,102 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF v5.4.3 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 23 2026 23:45:25[0m
+[0;32mI (30) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (34) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1768ch ( 95884) map[0m
+[0;32mI (121) esp_image: segment 1: paddr=000276b4 vaddr=3ffb0000 size=026ach (  9900) load[0m
+[0;32mI (125) esp_image: segment 2: paddr=00029d68 vaddr=40080000 size=062b0h ( 25264) load[0m
+[0;32mI (135) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=33b34h (211764) map[0m
+[0;32mI (207) esp_image: segment 4: paddr=00063b5c vaddr=400862b0 size=0a3b8h ( 41912) load[0m
+[0;32mI (224) esp_image: segment 5: paddr=0006df1c vaddr=50000000 size=0001ch (    28) load[0m
+[0;32mI (232) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (232) boot: Disabling RNG early entropy source...[0m
+[0;32mI (244) cpu_start: Multicore app[0m
+[0;32mI (253) cpu_start: Pro cpu start user code[0m
+[0;32mI (253) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (253) app_init: Application information:[0m
+[0;32mI (253) app_init: Project name:     modbus_master[0m
+[0;32mI (257) app_init: App version:      1[0m
+[0;32mI (261) app_init: Compile time:     May 18 2026 22:53:57[0m
+[0;32mI (266) app_init: ELF file SHA256:  c3e18f300...[0m
+[0;32mI (270) app_init: ESP-IDF:          v5.4.3[0m
+[0;32mI (274) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (278) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (282) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (286) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (292) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (297) heap_init: At 3FFB4260 len 0002BDA0 (175 KiB): DRAM[0m
+[0;32mI (302) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (308) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (313) heap_init: At 40090668 len 0000F998 (62 KiB): IRAM[0m
+[0;32mI (320) spi_flash: detected chip: generic[0m
+[0;32mI (322) spi_flash: flash io: dio[0m
+[0;33mW (325) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (338) main_task: Started on CPU0[0m
+[0;32mI (348) main_task: Calling app_main()[0m
+[0;32mI (378) esp_eth.netif.netif_glue: 00:4b:12:53:37:f7[0m
+[0;32mI (378) esp_eth.netif.netif_glue: ethernet attached to netif[0m
+[0;32mI (2278) ethernet_init: Ethernet(LAN87XX[23,18]) Started[0m
+[0;32mI (2278) ethernet_init: Ethernet(LAN87XX[23,18]) Link Up[0m
+[0;32mI (2278) ethernet_init: Ethernet(LAN87XX[23,18]) HW Addr 00:4b:12:53:37:f7[0m
+[0;32mI (2278) NETWORK_ETH: Static IP configured: 192.168.137.5, netmask: 255.255.255.0, gw: 192.168.137.1[0m
+[0;32mI (2288) esp_netif_handlers: eth ip: 192.168.137.5, mask: 255.255.255.0, gw: 192.168.137.1[0m
+[0;32mI (2298) NETWORK_ETH: Ethernet got IP: 192.168.137.5[0m
+[0;32mI (2298) uart: queue free spaces: 20[0m
+[0;32mI (2358) MASTER: Master init OK - 50 params[0m
+[0;32mI (2458) MASTER: Start continuous polling - 50 CIDs across 5 slaves[0m
+[1;31mE (2858) MB_CONTROLLER_MASTER: mbc_master_get_parameter(75): Master get parameter failure, error=(0x107) (ESP_ERR_TIMEOUT).[0m
+[1;31mE (2858) MASTER: Slave#1 CID0 (S1_ES35_Temperature) read FAIL 0x107 (ESP_ERR_TIMEOUT)[0m
+[1;31mE (3268) MB_CONTROLLER_MASTER: mbc_master_get_parameter(75): Master get parameter failure, error=(0x107) (ESP_ERR_TIMEOUT).[0m
+[1;31mE (3268) MASTER: Slave#1 CID1 (S1_ES35_Humidity) read FAIL 0x107 (ESP_ERR_TIMEOUT)[0m
+[1;31mE (3668) MB_CONTROLLER_MASTER: mbc_master_get_parameter(75): Master get parameter failure, error=(0x107) (ESP_ERR_TIMEOUT).[0m
+[1;31mE (3668) MASTER: Slave#1 CID2 (S1_ES35_AlarmTempHi) read FAIL 0x107 (ESP_ERR_TIMEOUT)[0m
+[1;31mE (4078) MB_CONTROLLER_MASTER: mbc_master_get_parameter(75): Master get parameter failure, error=(0x107) (ESP_ERR_TIMEOUT).[0m
+[1;31mE (4078) MASTER: Slave#1 CID3 (S1_ES35_AlarmTempLo) read FAIL 0x107 (ESP_ERR_TIMEOUT)[0m
+[1;31mE (4488) MB_CONTROLLER_MASTER: mbc_master_get_parameter(75): Master get parameter failure, error=(0x107) (ESP_ERR_TIMEOUT).[0m
+[1;31mE (4488) MASTER: Slave#1 CID4 (S1_ES35_SlaveAddrCfg) read FAIL 0x107 (ESP_ERR_TIMEOUT)[0m
+[1;31mE (4898) MB_CONTROLLER_MASTER: mbc_master_get_parameter(75): Master get parameter failure, error=(0x107) (ESP_ERR_TIMEOUT).[0m
+[1;31mE (4898) MASTER: Slave#2 CID5 (S2_PM2133_VoltA) read FAIL 0x107 (ESP_ERR_TIMEOUT)[0m
+[1;31mE (5308) MB_CONTROLLER_MASTER: mbc_master_get_parameter(75): Master get parameter failure, error=(0x107) (ESP_ERR_TIMEOUT).[0m
+[1;31mE (5308) MASTER: Slave#2 CID6 (S2_PM2133_VoltB) read FAIL 0x107 (ESP_ERR_TIMEOUT)[0m
+[1;31mE (5718) MB_CONTROLLER_MASTER: mbc_master_get_parameter(75): Master get parameter failure, error=(0x107) (ESP_ERR_TIMEOUT).[0m
+[1;31mE (5718) MASTER: Slave#2 CID7 (S2_PM2133_VoltC) read FAIL 0x107 (ESP_ERR_TIMEOUT)[0m
+[1;31mE (6118) MB_CONTROLLER_MASTER: mbc_master_get_parameter(75): Master get parameter failure, error=(0x107) (ESP_ERR_TIMEOUT).[0m
+[1;31mE (6118) MASTER: Slave#2 CID8 (S2_PM2133_CurrA) read FAIL 0x107 (ESP_ERR_TIMEOUT)[0m
+[1;31mE (6528) MB_CONTROLLER_MASTER: mbc_master_get_parameter(75): Master get parameter failure, error=(0x107) (ESP_ERR_TIMEOUT).[0m
+[1;31mE (6528) MASTER: Slave#2 CID9 (S2_PM2133_CurrB) read FAIL 0x107 (ESP_ERR_TIMEOUT)[0m
+[1;31mE (6938) MB_CONTROLLER_MASTER: mbc_master_get_parameter(75): Master get parameter failure, error=(0x107) (ESP_ERR_TIMEOUT).[0m
+[1;31mE (6938) MASTER: Slave#2 CID10 (S2_PM2133_CurrC) read FAIL 0x107 (ESP_ERR_TIMEOUT)[0m
+[1;31mE (7348) MB_CONTROLLER_MASTER: mbc_master_get_parameter(75): Master get parameter failure, error=(0x107) (ESP_ERR_TIMEOUT).[0m
+[1;31mE (7348) MASTER: Slave#2 CID11 (S2_PM2133_ActivePwrTotal) read FAIL 0x107 (ESP_ERR_TIMEOUT)[0m
+[1;31mE (7758) MB_CONTROLLER_MASTER: mbc_master_get_parameter(75): Master get parameter failure, error=(0x107) (ESP_ERR_TIMEOUT).[0m
+[1;31mE (7758) MASTER: Slave#2 CID12 (S2_PM2133_ReactPwrTotal) read FAIL 0x107 (ESP_ERR_TIMEOUT)[0m
+[1;31mE (8168) MB_CONTROLLER_MASTER: mbc_master_get_parameter(75): Master get parameter failure, error=(0x107) (ESP_ERR_TIMEOUT).[0m
+[1;31mE (8168) MASTER: Slave#2 CID13 (S2_PM2133_ApparPwrTotal) read FAIL 0x107 (ESP_ERR_TIMEOUT)[0m
+[1;31mE (8578) MB_CONTROLLER_MASTER: mbc_master_get_parameter(75): Master get parameter failure, error=(0x107) (ESP_ERR_TIMEOUT).[0m
+[1;31mE (8578) MASTER: Slave#2 CID14 (S2_PM2133_PFTotal) read FAIL 0x107 (ESP_ERR_TIMEOUT)[0m
+[1;31mE (8978) MB_CONTROLLER_MASTER: mbc_master_get_parameter(75): Master get parameter failure, error=(0x107) (ESP_ERR_TIMEOUT).[0m
+[1;31mE (8978) MASTER: Slave#2 CID15 (S2_PM2133_Frequency) read FAIL 0x107 (ESP_ERR_TIMEOUT)[0m
+[1;31mE (9388) MB_CONTROLLER_MASTER: mbc_master_get_parameter(75): Master get parameter failure, error=(0x107) (ESP_ERR_TIMEOUT).[0m
+[1;31mE (9388) MASTER: Slave#2 CID16 (S2_PM2133_EnergyKWh) read FAIL 0x107 (ESP_ERR_TIMEOUT)[0m
+[1;31mE (9798) MB_CON

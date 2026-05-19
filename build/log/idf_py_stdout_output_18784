@@ -1,0 +1,112 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF v5.4.3 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 23 2026 23:45:25[0m
+[0;32mI (30) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (34) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0e7d8h ( 59352) map[0m
+[0;32mI (108) esp_image: segment 1: paddr=0001e800 vaddr=3ffb0000 size=01818h (  6168) load[0m
+[0;32mI (111) esp_image: segment 2: paddr=00020020 vaddr=400d0020 size=15ac0h ( 88768) map[0m
+[0;32mI (143) esp_image: segment 3: paddr=00035ae8 vaddr=3ffb1818 size=00d94h (  3476) load[0m
+[0;32mI (144) esp_image: segment 4: paddr=00036884 vaddr=40080000 size=0ff38h ( 65336) load[0m
+[0;32mI (172) esp_image: segment 5: paddr=000467c4 vaddr=50000000 size=0001ch (    28) load[0m
+[0;32mI (180) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (180) boot: Disabling RNG early entropy source...[0m
+[0;32mI (192) cpu_start: Multicore app[0m
+[0;32mI (201) cpu_start: Pro cpu start user code[0m
+[0;32mI (201) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (201) app_init: Application information:[0m
+[0;32mI (201) app_init: Project name:     modbus_master[0m
+[0;32mI (205) app_init: App version:      1[0m
+[0;32mI (209) app_init: Compile time:     May 18 2026 00:42:00[0m
+[0;32mI (214) app_init: ELF file SHA256:  fd7ca57c1...[0m
+[0;32mI (218) app_init: ESP-IDF:          v5.4.3[0m
+[0;32mI (222) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (226) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (230) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (234) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (240) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (245) heap_init: At 3FFB3728 len 0002C8D8 (178 KiB): DRAM[0m
+[0;32mI (250) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (255) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (261) heap_init: At 4008FF38 len 000100C8 (64 KiB): IRAM[0m
+[0;32mI (268) spi_flash: detected chip: generic[0m
+[0;32mI (270) spi_flash: flash io: dio[0m
+[0;33mW (273) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (286) main_task: Started on CPU0[0m
+[0;32mI (296) main_task: Calling app_main()[0m
+[0;32mI (296) uart: queue free spaces: 20[0m
+[0;32mI (346) MASTER: Master init OK - 50 params[0m
+[0;32mI (446) MASTER: Start continuous polling - 50 CIDs across 5 slaves[0m
+[0;32mI (446) MASTER: Slave#1 CID0 S1_ES35_Temperature        =   25.300 C      (raw=253)[0m
+[0;32mI (456) MASTER: Slave#1 CID1 S1_ES35_Humidity           =   64.100 %rH    (raw=641)[0m
+[0;32mI (466) MASTER: Slave#1 CID2 S1_ES35_AlarmTempHi        =   35.000 C      (raw=350)[0m
+[0;32mI (486) MASTER: Slave#1 CID3 S1_ES35_AlarmTempLo        =   18.000 C      (raw=180)[0m
+[0;32mI (496) MASTER: Slave#1 CID4 S1_ES35_SlaveAddrCfg       =    1.000 --     (raw=1)[0m
+[0;32mI (516) MASTER: Slave#2 CID5 S2_PM2133_VoltA            =  220.500 V     [0m
+[0;32mI (546) MASTER: Slave#2 CID6 S2_PM2133_VoltB            =  221.100 V     [0m
+[0;32mI (566) MASTER: Slave#2 CID7 S2_PM2133_VoltC            =  219.800 V     [0m
+[0;32mI (596) MASTER: Slave#2 CID8 S2_PM2133_CurrA            =   12.400 A     [0m
+[0;32mI (616) MASTER: Slave#2 CID9 S2_PM2133_CurrB            =   11.900 A     [0m
+[0;32mI (646) MASTER: Slave#2 CID10 S2_PM2133_CurrC            =   12.100 A     [0m
+[0;32mI (666) MASTER: Slave#2 CID11 S2_PM2133_ActivePwrTotal   =    7.850 kW    [0m
+[0;32mI (676) MASTER: Slave#2 CID12 S2_PM2133_ReactPwrTotal    =    1.200 kVAR  [0m
+[0;32mI (706) MASTER: Slave#2 CID13 S2_PM2133_ApparPwrTotal    =    8.100 kVA   [0m
+[0;32mI (716) MASTER: Slave#2 CID14 S2_PM2133_PFTotal          =    0.970 PF    [0m
+[0;32mI (736) MASTER: Slave#2 CID15 S2_PM2133_Frequency        =   50.000 Hz    [0m
+[0;32mI (746) MASTER: Slave#2 CID16 S2_PM2133_EnergyKWh        = 12345.600 kWh   [0m
+[0;32mI (786) MASTER: Slave#2 CID17 S2_PM2133_CT_Ratio         =  100.000 --     (raw=100)[0m
+[0;32mI (816) MASTER: Slave#2 CID18 S2_PM2133_ResetEnergy      =    0.000 --     (raw=0)[0m
+[0;32mI (846) MASTER: Slave#3 CID19 S3_VFD_OutputFreq          =   50.000 Hz     (raw=5000)[0m
+[0;33mW (846) MASTER: Alarm: slave#3 CID19 S3_VFD_OutputFreq is **50.000 Hz** out of range [0.000, 6.000][0m
+[0;32mI (876) MASTER: Slave#3 CID20 S3_VFD_OutputCurr          =   12.300 A      (raw=123)[0m
+[0;32mI (896) MASTER: Slave#3 CID21 S3_VFD_DcBusVolt           =  540.000 V      (raw=540)[0m
+[0;32mI (926) MASTER: Slave#3 CID22 S3_VFD_OutputTorque        =   82.500 %      (raw=825)[0m
+[0;32mI (946) MASTER: Slave#3 CID23 S3_VFD_FreqSetpoint        =   50.000 Hz     (raw=5000)[0m
+[0;33mW (946) MASTER: Alarm: slave#3 CID23 S3_VFD_FreqSetpoint is **50.000 Hz** out of range [0.000, 6.000][0m
+[0;32mI (966) MASTER: Slave#3 CID24 S3_VFD_AccelTime           =   10.000 s      (raw=100)[0m
+[0;32mI (976) MASTER: Slave#3 CID25 S3_VFD_DecelTime           =   10.000 s      (raw=100)[0m
+[0;32mI (986) MASTER: Slave#3 CID26 S3_VFD_MaxFreq             =   60.000 Hz     (raw=6000)[0m
+[0;33mW (986) MASTER: Alarm: slave#3 CID26 S3_VFD_MaxFreq is **60.000 Hz** out of range [0.000, 6.000][0m
+[0;32mI (996) MASTER: Slave#3 CID27 S3_VFD_RunStop             = ON (0x01)[0m
+[0;32mI (1016) MASTER: Slave#3 CID28 S3_VFD_FwdRev              = OFF (0x00)[0m
+[0;32mI (1036) MASTER: Slave#3 CID29 S3_VFD_FaultReset          = OFF (0x00)[0m
+[0;32mI (1066) MASTER: Slave#3 CID30 S3_VFD_IsRunning           = ON (0x01)[0m
+[0;32mI (1096) MASTER: Slave#3 CID31 S3_VFD_AtSpeed             = ON (0x01)[0m
+[0;32mI (1116) MASTER: Slave#3 CID32 S3_VFD_FaultActive         = OFF (0x00)[0m
+[0;32mI (1136) MASTER: Slave#4 CID33 S4_ADAM_DO_Ch0             = ON (0x01)[0m
+[0;32mI (1146) MASTER: Slave#4 CID34 S4_ADAM_DO_Ch1             = OFF (0x00)[0m
+[0;32mI (1166) MASTER: Slave#4 CID35 S4_ADAM_DO_Ch2             = ON (0x01)[0m
+[0;32mI (1186) MASTER: Slave#4 CID36 S4_ADAM_DI_Ch0             = ON (0x01)[0m
+[0;32mI (1216) MASTER: Slave#4 CID37 S4_ADAM_DI_Ch1             = OFF (0x00)[0m
+[0;32mI (1236) MASTER: Slave#4 CID38 S4_ADAM_DI_Ch2             = ON (0x01)[0m
+[0;32mI (1246) MASTER: Slave#4 CID39 S4_ADAM_WatchdogEn         =    1.000 --     (raw=1)[0m
+[0;32mI (1276) MASTER: Slave#4 CID40 S4_ADAM_WatchdogTimeout    =   30.000 s      (raw=30)[0m
+[0;32mI (1296) MASTER: Slave#5 CID41 S5_Moxa_AI_Ch0             =    6.000 mA     (raw=8192)[0m
+[0;32mI (1326) MASTER: Slave#5 CID42 S5_Moxa_AI_Ch1             =   10.000 mA     (raw=24576)[0m
+[0;32mI (1366) MASTER: Slave#5 CID43 S5_Moxa_AI_Ch2             =   14.000 mA     (raw=40960)[0m
+[0;32mI (1386) MASTER: Slave#5 CID44 S5_Moxa_AI_Ch3             =   18.000 mA     (raw=57344)[0m
+[0;32mI (1396) MASTER: Slave#5 CID45 S5_Moxa_DO_Ch0             = ON (0x01)[0m
+[0;32mI (1426) MASTER: Slave#5 CID46 S5_Moxa_DO_Ch1             = OFF (0x00)[0m
+[0;32mI (1446) MASTER: Slave#5 CID47 S5_Moxa_DI_Ch0             = ON (0x01)[0m
+[0;32mI (1466) MASTER: Slave#5 CID48 S5_Moxa_DI_Ch1             = ON (0x01)[0m
+[0;32mI (1486) MASTER: Slave#5 CID49 S5_Moxa_DI_Ch2             = OFF (0x00)[0m
